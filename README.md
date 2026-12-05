@@ -1,6 +1,6 @@
 Only one method called gen(...)
 
-gen(...) need to int paramethers min and max
+gen(...) need two int paramethers, min and max
 
 gen(min, max) 
 
