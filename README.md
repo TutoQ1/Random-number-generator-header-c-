@@ -6,3 +6,5 @@ gen(min, max)
 
 - min = minimum part of the range
 - max = maximum part of the range
+
+to import just #include "decord_h.h"
