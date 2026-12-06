@@ -1,4 +1,4 @@
-Only one method called gen(...)
+Only one method called gen(...), then it return a random number (int)
 
 gen(...) need two int paramethers, min and max
 
